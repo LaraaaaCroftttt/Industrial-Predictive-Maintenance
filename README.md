@@ -16,11 +16,11 @@ A reproducible, educational machine failure screening project using fictional ma
 
 ### ROC and Precision-Recall Curves
 
-![Model Evaluation](outputs/Model-Evaluation.png)
+![Model Evaluation](Model-Evaluation.png)
 
 ### Confusion Matrix
 
-![Confusion Matrix](outputs/Confusion-Matrix.png)
+![Confusion Matrix](Confusion-Matrix.png)
 
 ## Power BI Report
 
