@@ -1,0 +1,21 @@
+INDUSTRIAL PREDICTIVE MAINTENANCE | SIMULATED DATA
+Historical records: 3,840 | Simulated failures: 261
+Feature count: 9 (no machine ID, date or future outcome)
+
+Training  : 2,304 rows | 2026-01-01 to 2026-05-24 | failures 157
+Validation: 768 rows | 2026-05-25 to 2026-07-11 | failures 52
+Test      : 768 rows | 2026-07-12 to 2026-08-28 | failures 52
+
+MODEL COMPARISON (chronological test period)
+              model  roc_auc  average_precision  precision  recall    f1
+Logistic Regression    0.694              0.165      0.131   0.538 0.211
+      Random Forest    0.721              0.135      0.107   0.750 0.188
+
+Selected model (validation AP): Logistic Regression
+Review threshold (validation F2): 0.10
+Latest snapshots: 16 | Review flags: 5
+
+Latest snapshot risk scores are uncalibrated screening scores.
+Synthetic data only; no real-world predictive or safety validity.
+Outputs: model_metrics.csv, test_predictions.csv, machine_risk.csv,
+Model-Evaluation.png, Confusion-Matrix.png
