@@ -2,6 +2,32 @@
 
 A reproducible, educational machine failure screening project using fictional manufacturing sensor snapshots. The dataset represents 16 machines across four machine types, with 240 days of labeled history (3,840 observations) and a later set of 16 unlabeled snapshots. The illustrative target is whether a simulated failure occurs in the next 24 hours.
 
+## Interactive Power BI Dashboards
+
+### Machine Risk Overview
+
+![Machine Risk Overview](Machine-Risk-Dashboard.png)
+
+### Machine Learning Performance
+
+![Machine Learning Performance](ML-Performance-Dashboard.png)
+
+## Machine Learning Evaluation
+
+### ROC and Precision-Recall Curves
+
+![Model Evaluation](outputs/Model-Evaluation.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](outputs/Confusion-Matrix.png)
+
+## Power BI Report
+
+The included Power BI report provides interactive machine screening and model performance visualizations.
+
+To refresh the report on another computer, regenerate the CSV outputs and update the Power BI data source paths to your local project folder.
+
 ## Workflow
 
 1. Generate synthetic observations and probabilistic failure outcomes.
